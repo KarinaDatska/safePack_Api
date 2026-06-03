@@ -1,0 +1,6 @@
+@pakyvalniMaterialuApi_HostAddress = http://localhost:5220
+
+GET {{pakyvalniMaterialuApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
